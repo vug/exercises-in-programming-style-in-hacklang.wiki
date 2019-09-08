@@ -1,9 +1,16 @@
 # Naming
-* Trinity: Model-View-Controller
+* Cookbook: Procedural
+* Pipeline: Functional / Pipeline
+* Code Golf:
+* Infinite Mirror: Recursion
+* Kick Forward: Continuation-passing
+* The One: Monadic Identity / Imperative Functional (The wrapper of all things)
 * Things: Objects
+* Letterbox: Messaging
+* .
 * Hollywood: Callbacks
 * Bulletin Board: Publisher/Subscriber
-* Kick Forward: Continuation-passing
+* Trinity: Model-View-Controller
 
 # References
 * [Exercises in Programming Style \| Henrik Warne's blog](https://henrikwarne.com/2018/03/13/exercises-in-programming-style/)
