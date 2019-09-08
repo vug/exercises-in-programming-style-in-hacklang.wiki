@@ -1,3 +1,13 @@
+# Naming
+* Trinity: Model-View-Controller
+* Things: Objects
+* Hollywood: Callbacks
+* Bulletin Board: Publisher/Subscriber
+* Kick Forward: Continuation-passing
+
+# References
+* [Exercises in Programming Style \| Henrik Warne's blog](https://henrikwarne.com/2018/03/13/exercises-in-programming-style/)
+
 # Exercise 08 - Kick Forward
 
 Other names:
