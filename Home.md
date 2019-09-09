@@ -9,8 +9,8 @@
 * Letterbox: Messaging
 * Closed Maps: Prototype
 * Abstract Things: Abstract Data Types
+* Hollywood: Callback Hell / Inversion of Control
 * .
-* Hollywood: Callbacks
 * Bulletin Board: Publisher/Subscriber
 * Trinity: Model-View-Controller
 
