@@ -1,12 +1,14 @@
 # Naming
 * Cookbook: Procedural
 * Pipeline: Functional / Pipeline
-* Code Golf:
+* Code Golf: Shortest LoC
 * Infinite Mirror: Recursion
 * Kick Forward: Continuation-passing
 * The One: Monadic Identity / Imperative Functional (The wrapper of all things)
 * Things: Objects
 * Letterbox: Messaging
+* Closed Maps: Prototype
+* Abstract Things: Abstract Data Types
 * .
 * Hollywood: Callbacks
 * Bulletin Board: Publisher/Subscriber
