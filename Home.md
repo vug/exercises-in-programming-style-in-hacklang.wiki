@@ -10,8 +10,9 @@
 * Closed Maps: Prototype
 * Abstract Things: Abstract Data Types
 * Hollywood: Callback Hell / Inversion of Control
-* .
 * Bulletin Board: Publisher/Subscriber
+* Introspective: Introspective
+* .
 * Trinity: Model-View-Controller
 
 # References
