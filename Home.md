@@ -12,6 +12,7 @@
 * Hollywood: Callback Hell / Inversion of Control
 * Bulletin Board: Publisher/Subscriber
 * Introspective: Introspective
+* Aspects: Aspect-Oriented
 * .
 * Trinity: Model-View-Controller
 
