@@ -13,7 +13,10 @@
 * Bulletin Board: Publisher/Subscriber
 * Introspective: Introspective
 * Aspects: Aspect-Oriented
+* Plugins: Dynamically Loadable Modules
+* Constructivist: Constructive / Fallback to meaningful defaults
 * .
+* Tantrum: Design by contract
 * Trinity: Model-View-Controller
 
 # References
