@@ -15,8 +15,9 @@
 * Aspects: Aspect-Oriented
 * Plugins: Dynamically Loadable Modules
 * Constructivist: Constructive / Fallback to meaningful defaults
-* .
 * Tantrum: Design by contract
+* Passive Aggressive: Exceptions
+* .
 * Trinity: Model-View-Controller
 
 # References
