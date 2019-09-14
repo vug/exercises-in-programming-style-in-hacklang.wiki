@@ -18,6 +18,7 @@
 * Tantrum: Design by contract
 * Passive Aggressive: Exceptions
 * Declared Intentions: Type Checking (in run-time)
+* Quarantine: Monadic IO, lazy evaluation
 * .
 * Trinity: Model-View-Controller
 
