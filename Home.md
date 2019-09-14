@@ -17,6 +17,7 @@
 * Constructivist: Constructive / Fallback to meaningful defaults
 * Tantrum: Design by contract
 * Passive Aggressive: Exceptions
+* Declared Intentions: Type Checking (in run-time)
 * .
 * Trinity: Model-View-Controller
 
