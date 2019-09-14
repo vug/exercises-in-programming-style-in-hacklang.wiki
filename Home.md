@@ -19,8 +19,9 @@
 * Passive Aggressive: Exceptions
 * Declared Intentions: Type Checking (in run-time)
 * Quarantine: Monadic IO, lazy evaluation
+* Persistent Tables: Relational Database
 * .
-* Persistent Tables: Relational Model
+* Spreadsheet: Spreadsheet, active data
 * Trinity: Model-View-Controller
 
 # References
