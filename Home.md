@@ -20,6 +20,7 @@
 * Declared Intentions: Type Checking (in run-time)
 * Quarantine: Monadic IO, lazy evaluation
 * .
+* Persistent Tables: Relational Model
 * Trinity: Model-View-Controller
 
 # References
