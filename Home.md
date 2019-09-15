@@ -21,8 +21,11 @@
 * Quarantine: Monadic IO, lazy evaluation
 * Persistent Tables: Relational Database
 * Spreadsheet: Spreadsheet, active data
+* Lazy rivers: generators, data stream
+* Actors: multi-thread messaging
+* Dataspaces: multi-thread shared memory, data intensive parallelism
 * .
-* Lazy rivers: co-routines, data stream
+* Map-Reduce
 * Trinity: Model-View-Controller
 
 # References
