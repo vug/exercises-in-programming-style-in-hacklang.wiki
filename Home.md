@@ -24,8 +24,10 @@
 * Lazy rivers: generators, data stream
 * Actors: multi-thread messaging
 * Dataspaces: multi-thread shared memory, data intensive parallelism
-* .
 * Map-Reduce
+* Double Map-Reduce: Hadoop
+* .
+
 * Trinity: Model-View-Controller
 
 # References
