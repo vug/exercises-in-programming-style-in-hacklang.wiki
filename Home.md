@@ -20,8 +20,9 @@
 * Declared Intentions: Type Checking (in run-time)
 * Quarantine: Monadic IO, lazy evaluation
 * Persistent Tables: Relational Database
-* .
 * Spreadsheet: Spreadsheet, active data
+* .
+* Lazy rivers: co-routines, data stream
 * Trinity: Model-View-Controller
 
 # References
