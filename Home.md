@@ -27,8 +27,8 @@
 * Map-Reduce
 * Double Map-Reduce: Hadoop
 * .
-
 * Trinity: Model-View-Controller
+* RESTful
 
 # References
 * [Exercises in Programming Style \| Henrik Warne's blog](https://henrikwarne.com/2018/03/13/exercises-in-programming-style/)
