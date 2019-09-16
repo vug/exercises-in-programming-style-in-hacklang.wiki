@@ -1,4 +1,7 @@
 # Naming
+* Good Old Times: No variable names, no functions, limited memory.
+* Go Forth: Stack Machine
+* Monolith: No abstractions
 * Cookbook: Procedural
 * Pipeline: Functional / Pipeline
 * Code Golf: Shortest LoC
