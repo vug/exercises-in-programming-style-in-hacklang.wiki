@@ -1,47 +1,8 @@
-# Naming
-* Good Old Times: No variable names, no functions, limited memory.
-* Go Forth: Stack Machine
-* Monolith: No abstractions
-* Cookbook: Procedural
-* Pipeline: Functional / Pipeline
-* Code Golf: Shortest LoC
-* Infinite Mirror: Recursion
-* Kick Forward: Continuation-passing
-* The One: Monadic Identity / Imperative Functional (The wrapper of all things)
-* Things: Objects
-* Letterbox: Messaging
-* Closed Maps: Prototype
-* Abstract Things: Abstract Data Types
-* Hollywood: Callback Hell / Inversion of Control
-* Bulletin Board: Publisher/Subscriber
-* Introspective: Introspective
-* Aspects: Aspect-Oriented
-* Plugins: Dynamically Loadable Modules
-* Constructivist: Constructive / Fallback to meaningful defaults
-* Tantrum: Design by contract
-* Passive Aggressive: Exceptions
-* Declared Intentions: Type Checking (in run-time)
-* Quarantine: Monadic IO, lazy evaluation
-* Persistent Tables: Relational Database
-* Spreadsheet: Spreadsheet, active data
-* Lazy rivers: generators, data stream
-* Actors: multi-thread messaging
-* Dataspaces: multi-thread shared memory, data intensive parallelism
-* Map-Reduce
-* Double Map-Reduce: Hadoop
-* .
-* Trinity: Model-View-Controller
-* RESTful
-
 # References
 * [Exercises in Programming Style \| Henrik Warne's blog](https://henrikwarne.com/2018/03/13/exercises-in-programming-style/)
 * [sajjadt/programming\-styles: Term frequency implementation in different programming styles](https://github.com/sajjadt/programming-styles)
 
 # Exercise 08 - Kick Forward
-
-Other names:
-* Continuation-passing style
-* Crochet loop
 
 First tried to place functions at module-level and call them from main function.
 
